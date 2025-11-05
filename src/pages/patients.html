@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historial de Pacientes</title>
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <header>
+    <h1>Historial de Pacientes</h1>
+    <a href="../../index.html" class="back-link">← Volver al inicio</a>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Registrar Nuevo Paciente</h2>
+      <form id="form-paciente">
+        <div class="form-group">
+          <label>Nombre completo:</label>
+          <input type="text" placeholder="Ej: Juan Pérez" required>
+        </div>
+        <div class="form-group">
+          <label>Documento:</label>
+          <input type="text" placeholder="Ej: 1002345678" required>
+        </div>
+        <div class="form-group">
+          <label>Fecha de nacimiento:</label>
+          <input type="date" required>
+        </div>
+        <div class="form-group">
+          <label>Motivo de consulta:</label>
+          <textarea rows="3" placeholder="Ej: Dolor de cabeza persistente"></textarea>
+        </div>
+        <button type="submit">Guardar Registro</button>
+      </form>
+    </section>
+
+    <section class="table-section">
+      <h2>Registros Existentes</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Documento</th>
+            <th>Fecha de Nacimiento</th>
+            <th>Motivo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>María López</td>
+            <td>1002456789</td>
+            <td>1992-06-14</td>
+            <td>Chequeo general</td>
+          </tr>
+          <tr>
+            <td>Carlos Gómez</td>
+            <td>1003987654</td>
+            <td>1988-09-21</td>
+            <td>Dolor abdominal</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Clínica Salud Viva</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "historial-pacientes",
+  "version": "1.0.0",
+  "description": "Plataforma sencilla de historial de pacientes (HTML + CSS)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
